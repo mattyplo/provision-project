@@ -1,5 +1,7 @@
 # Final editorial review — 2026-11-22
 
+**Provenance correction (2026-11-28):** The earlier retrieval attempts did not leave inspectable source responses sufficient to substantiate the specific access classifications (18 readable, two HTTP 403, two oversized, two extraction failures) or fresh claim-level confirmations. Treat those classifications as unconfirmed historical agent reports, not observed verification evidence. The 27 external link occurrences / 24 unique URLs were independently recounted from the draft. Earlier audit findings remain historical reports, not newly certified by this closeout. See [closeout](closeout-20261128.md).
+
 **Reviewed:** [public-facing provision draft](provision-record-draft.md), [publication-readiness history](publication-readiness-review.md), [citation inventory](outbound-citation-inventory-final.md), and [initial research comparison](comparison.md). **Disposition: research record suitable for review/merge with explicit limitations; public publication sign-off remains conditional.** This is an editorial synthesis, **not** a new primary-source verification pass.
 
 ## Seven-question editorial assessment
