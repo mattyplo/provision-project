@@ -1,5 +1,7 @@
 # EITC §32 — independent research-run comparison (initial audit, 2026-11-16)
 
+**Supersession note (2026-11-28):** This is the dated initial comparison, not current audit status. The later citation QA identifies §4.06 rather than §3.06 of Rev. Proc. 2025-32. See [closeout](closeout-20261128.md) for provenance limitations and current disposition.
+
 **Status:** completed report-to-report comparison; **partial independent source audit**, not a publication-ready EITC record. **Legal snapshot:** 2026-10-31. Related: #29, #9. Preserve archived outputs unchanged.
 
 ## Inputs and comparability
