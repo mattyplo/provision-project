@@ -1,5 +1,7 @@
 # Earned Income Tax Credit (EITC) — audited provision record (draft)
 
+**Publication status (2026-11-28):** Draft research synthesis; independent source verification is incomplete. Prior audit assertions are not a substitute for inspectable source evidence. See [closeout](closeout-20261128.md).
+
 **Provision:** 26 U.S.C. §32 · **Research snapshot:** October 31, 2026 · **Last editorial update:** November 22, 2026 · **Status:** Draft for editorial review. This is an evidence synthesis, not legal or tax advice. Each source supports the specific claim alongside it; research findings are not treated as statutory facts.
 
 ## At a glance
@@ -45,10 +47,10 @@ For TY2022, IRS reports a **national 80.8% participation estimate using ACS-link
 
 ### Infant health
 - **Hoynes, Miller & Simon:** the **2012 NBER working paper** reports **6.7–10.8%** relative low-birth-weight reductions per $1,000 EITC increase in its specified population; the **2015 published paper** reports about **2–3% relative** per $1,000 policy-induced after-tax income. **These are versions of the same research, not independent corroborations.** [Working paper](https://www.nber.org/papers/w18206); [published article](https://gspp.berkeley.edu/archived/files/research/pdf/Hoynes-Miller-Simon-AEJPolicy-Feb-2015.pdf).
-- **Dench & Joyce (2020)** reproduce some key subgroup contrasts but report nonzero parity-placebo differences and question the causal identification. The original authors **acknowledge the fourth-versus-third-birth placebo anomaly** (and note their 2015 paper disclosed it), but **dispute the critics' interpretation** based on timing and other robustness checks. Both the criticism and response are retained; **causality remains contested**. [Critique](https://www.danieldench.com/static/pdfs/published/HE2.pdf); [authors' response](https://gspp.berkeley.edu/assets/uploads/research/pdf/DJ_response_JHE_012519.pdf); [table-level audit](empirical-robustness-tables.md).
+- **Dench & Joyce (2020)** reproduce some key subgroup contrasts but report nonzero parity-placebo differences and question the causal identification. The original authors dispute the critique in their response; the more specific characterization of their placebo discussion in the earlier audit requires fresh source inspection. Both the criticism and response are retained; **causality remains contested**. [Critique](https://www.danieldench.com/static/pdfs/published/HE2.pdf); [authors' response](https://gspp.berkeley.edu/assets/uploads/research/pdf/DJ_response_JHE_012519.pdf); [table-level audit](empirical-robustness-tables.md).
 
 ## Evidence and editorial limitations
-- **Verified statutory/administrative facts:** tied to enacted text, IRS, JCT and GAO sources, with tax-year/fiscal-year and estimate-vintage distinctions.
+- **Statutory/administrative claims with cited sources:** tied to enacted text, IRS, JCT and GAO sources, with tax-year/fiscal-year and estimate-vintage distinctions.
 - **Researcher-reported empirical findings:** attributed to their authors; selected robustness tables were inspected but **underlying regressions were not independently reproduced**. Do not read “statistically significant” as “causally settled.”
 - **Unknown:** national ultimate incidence split; complete causal attribution of employment and infant-health effects; every TY2026 special-case eligibility interaction.
 - **Historical limits:** selected major amendments and a bounded direct-§32 cutoff, not a claim to every indirect tax interaction.
