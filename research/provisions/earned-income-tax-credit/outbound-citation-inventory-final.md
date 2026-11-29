@@ -1,5 +1,7 @@
 # Outbound citation inventory and final verification — 2026-11-22
 
+**Provenance correction (2026-11-28):** The earlier retrieval attempts did not leave inspectable source responses sufficient to substantiate the specific access classifications (18 readable, two HTTP 403, two oversized, two extraction failures) or fresh claim-level confirmations. Treat those classifications as unconfirmed historical agent reports, not observed verification evidence. The 27 external link occurrences / 24 unique URLs were independently recounted from the draft. Earlier audit findings remain historical reports, not newly certified by this closeout. See [closeout](closeout-20261128.md).
+
 **Scope:** enumerated **27 external citations / 24 distinct URLs** directly from the current [provision record](provision-record-draft.md). Reopened all distinct URL targets via the web research interface, including eight from [pass 1](material-link-audit-pass1.md). **An access error is not evidence that the link is dead.** This inventory completes the *attempted* link sweep; it does **not** certify that all links are publicly accessible from all environments or that all cited numerical claims have been independently replicated.
 
 ## Source-level link results (24 unique targets)
