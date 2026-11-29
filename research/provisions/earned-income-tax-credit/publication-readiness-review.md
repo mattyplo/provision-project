@@ -1,5 +1,7 @@
 # Publication-readiness review — EITC provision draft
 
+**Provenance correction (2026-11-28):** The earlier retrieval attempts did not leave inspectable source responses sufficient to substantiate the specific access classifications (18 readable, two HTTP 403, two oversized, two extraction failures) or fresh claim-level confirmations. Treat those classifications as unconfirmed historical agent reports, not observed verification evidence. The 27 external link occurrences / 24 unique URLs were independently recounted from the draft. Earlier audit findings remain historical reports, not newly certified by this closeout. See [closeout](closeout-20261128.md).
+
 **Review date:** 2026-11-19. **Target:** [provision-record-draft.md](provision-record-draft.md). **Legal cutoff:** 2026-10-31. **Decision:** **CONDITIONAL / NOT YET APPROVED**. This is an editorial and source-provenance review, not a new full primary-source audit.
 
 ## Seven-question coverage
