@@ -1,5 +1,7 @@
 # Systematic material-link audit — pass 1 (2026-11-22)
 
+**Provenance correction (2026-11-28):** The earlier retrieval attempts did not leave inspectable source responses sufficient to substantiate the specific access classifications (18 readable, two HTTP 403, two oversized, two extraction failures) or fresh claim-level confirmations. Treat those classifications as unconfirmed historical agent reports, not observed verification evidence. The 27 external link occurrences / 24 unique URLs were independently recounted from the draft. Earlier audit findings remain historical reports, not newly certified by this closeout. See [closeout](closeout-20261128.md).
+
 **Scope:** live-opened eight material external source URLs in the current public draft. This is a **targeted material-link sample, not an exhaustive audit of every URL**. Link access and content verification are separate checks. For sources with searchable text, the indicated claims were spot-checked against visible content. No microdata replication.
 
 | Source / draft use | Link access | Evidence inspection and outcome |
